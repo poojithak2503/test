@@ -1,0 +1,27 @@
+<DOCTYPE html!>
+    <html>
+    <head>
+        <title>GAME_DICE</title>
+        
+        </head>
+        <script>
+        function callme()
+        {
+        var n =document.getElementId("nn").value;
+        var res = Math.power(2,n);
+        document.getElementById("res").value= res;
+        }
+        
+        </script>
+    <body>
+        <a href="index.html">Back Home</a>
+        <h1>Enter an exponent i will find power of two</h1>
+            enter number:
+        <input id="nn" type="text" value="0"><br/>
+     Result 2 power your number:
+       <input id="res" type="text"><br/>
+        
+        <button onClick="callme()">Find the power</button>
+        
+    </body>
+    </html>

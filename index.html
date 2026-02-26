@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <style>
+        body {
+            background-color: lightgray;
+            color: black;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            color: black;
+            text-align: center;
+        }
+
+        .header-container {
+            padding: 15px;
+            background-color: coral;
+            color: white;
+            text-align: center;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-size: 16px;
+            padding: 8px 12px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        a:hover {
+            background-color: lightcyan;
+        }
+
+        .image {
+            border-radius: 50%;
+            margin: 20px auto;
+            display: block;
+            border: 3px solid black;
+        }
+
+        button {
+            font-family: 'Arial', sans-serif;
+            font-size: 16px;
+            color: white;
+            background-color: mediumturquoise;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: darkturquoise;
+        }
+
+        table {
+            margin: 20px auto;
+            width: 70%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid lightgray;
+            text-align: center;
+        }
+
+        th {
+            background-color: coral;
+            color: white;
+        }
+
+        td {
+            background-color: lightgray;
+        }
+
+        #riv, #co {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        ol {
+            font-size: 16px;
+            padding-left: 20px;
+        }
+
+        #class_work {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        #class_work li {
+            margin: 10px 0;
+        }
+
+        #class_work a {
+            color: mediumturquoise;
+            text-decoration: none;
+        }
+
+        #class_work a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-container">
+        <h1>Poojitha Kanuri</h1>
+        <a href="../../mmFiles/stud597BH1.html">Back</a>
+    </div>
+
+    <img src="images/photo.jpg" width="200px" height="200px" class="image">
+
+    <h2>Computer Science | May 2026</h2>
+    <h3>COMP-597 B. Spring 2025</h3>
+
+    <div>
+        <button><a href="about_me.html">About Me</a></button>
+        <button><a href="contact_me.html">Contact Me</a></button>
+        <button><a href="mycourses.html">Courses</a></button>
+        <button><a href="#riv">Courses I Took</a></button>
+        <button><a href="#cs">CS Founders</a></button>
+        <button><a href="#co">Copilot Images</a></button>
+        <button><a href="#class_work">Class Work</a></button>
+    </div>
+
+    <p>I am a student at Rivier University. Courses I took in Spring 2025:</p>
+    <div id="riv">
+        <table>
+            <tr>
+                <th>Sem</th>
+                <th>Course</th>
+            </tr>
+            <tr>
+                <td>COMP 597</td>
+                <td>Web Development</td>
+            </tr>
+            <tr>
+                <td>COMP 585</td>
+                <td>Java Programming</td>
+            </tr>
+            <tr>
+                <td>COMP 552</td>
+                <td>Object-Oriented Design</td>
+            </tr>
+        </table>
+    </div>
+
+    <h2 id="cs">Computer Science Founders</h2>
+    <table>
+        <tr>
+            <td>Tim Berners-Lee</td>
+            <td><img src="images/tim.webp" width="100px" alt="Tim Berners-Lee"></td>
+        </tr>
+        <tr>
+            <td>Grace Hopper</td>
+            <td><img src="images/grace.webp" width="100px" alt="Grace Hopper"></td>
+        </tr>
+        <tr>
+            <td>Charles Babbage</td>
+            <td><img src="images/Charles.webp" width="100px" alt="Charles Babbage"></td>
+        </tr>
+    </table>
+
+    <p>I am interested in:</p>
+    <ol>
+        <li>Netflix</li>
+        <li>Amazon</li>
+        <li>YouTube</li>
+    </ol>
+
+    <a href="https://www.rivier.edu/"><img src="images/rivier.jpeg" alt="Rivier University" width="300px"></a>
+
+    <div id="co">
+        <h3>AI Generated Images</h3>
+        <table align="center">
+            <tr>
+                <td><img src="images/download.png" width="300px" alt="Image 1"></td>
+                <td><img src="images/download2.png" width="300px" alt="Image 2"></td>
+            </tr>
+            <tr>
+                <td><img src="images/download3.png" width="300px" alt="Image 3"></td>
+                <td><img src="images/download4.png" width="300px" alt="Image 4"></td>
+            </tr>
+        </table>
+    </div>
+
+    <h1>Class Work</h1>
+    <ul id="class_work">
+        <li>Week 3: <a href="boxes.html">boxes.html</a></li>
+        <li>Week 3: <a href="flag.html">flags.html</a></li>
+        <li>Week 3: <a href="signature.html">sign.html</a></li>
+        <li>Week 4: <a href="audio.html">audio.html</a></li>
+        <li>Week 4: <a href="gameDice.html">Dicegame.html</a></li>
+        <li>Week 6: <a href="kilobytes0.html">kilobytes.html</a></li>
+        <li>Week 6: <a href="Capitals0.html">capitals.html</a></li>
+        <li>Week 6: <a href="quiz.html">quiz.html</a></li>
+        <li>Week 6: <a href="gameCard0.html">cardgame.html</a></li>
+    </ul>
+
+</body>
+</html>

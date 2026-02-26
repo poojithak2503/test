@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>TRAVEL & EXPLORE</title>
+        <style>
+            body {
+                font-family: 'Times New Roman', Times, serif;
+                display: flex;
+                flex-direction: column;
+                justify-content: center; 
+                align-items: center;
+                height: 120vh;
+                margin: 0;
+                background-image: url("images/bg_2.jpg");
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                text-align: center;
+                color: white;
+            }
+
+            img {
+                height: 70px;
+                border-radius: 15px;
+            }
+
+            .one {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                flex-direction: row;
+                margin-bottom: 20px;
+            }
+
+            button {
+                padding: 10px 20px;
+                background-color: DodgerBlue;
+                color: whitesmoke;
+                border: none;
+                border-radius: 5px;
+                font-size: 16px;
+                cursor: pointer;
+                transition: background-color 0.3s;
+                margin: 10px;
+            }
+
+            button:hover {
+                background-color: MediumBlue;
+            }
+
+            .quiz-container {
+                background: rgba(0, 0, 0, 0.6);
+                padding: 20px;
+                border-radius: 10px;
+                width: 50%;
+                max-width: 400px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h2>Test your knowledge of Sports</h2>
+            <img src="images/quiz.png" alt="game">
+        </header>
+
+        <div class="quiz-container">
+            <h3 id="question">Loading question...</h3>
+            <div id="options"></div>
+            <p id="feedback"></p>
+        </div>
+
+        <div class="one">
+            <img src="images/plane.jpg" alt="Plane">
+            <h1>Your Adventure Awaits</h1>
+        </div>
+        
+        <button onclick="window.location.href='travel_two.html'">Click here</button>
+
+        <script>
+            const quizData = [
+                { question: "How many players are there in a soccer team?", options: ["9", "10", "11", "12"], answer: "11" },
+                { question: "Which sport is played with a shuttlecock?", options: ["Badminton", "Tennis", "Squash", "Volleyball"], answer: "Badminton" },
+                { question: "What is the national sport of India?", options: ["Cricket", "Hockey", "Kabaddi", "Football"], answer: "Hockey" }
+            ];
+
+            let currentQuestionIndex = 0;
+            const questionElement = document.getElementById("question");
+            const optionsElement = document.getElementById("options");
+            const feedbackElement = document.getElementById("feedback");
+
+            function loadQuestion() {
+                let q = quizData[currentQuestionIndex];
+                questionElement.innerText = q.question;
+                optionsElement.innerHTML = "";
+                
+                q.options.forEach(option => {
+                    let btn = document.createElement("button");
+                    btn.innerText = option;
+                    btn.onclick = () => checkAnswer(option);
+                    optionsElement.appendChild(btn);
+                });
+            }
+
+            function checkAnswer(selectedOption) {
+                let correctAnswer = quizData[currentQuestionIndex].answer;
+                if (selectedOption === correctAnswer) {
+                    feedbackElement.innerText = "Correct! Well done!";
+                    feedbackElement.style.color = "lightgreen";
+                } else {
+                    feedbackElement.innerText = "Wrong! Try again.";
+                    feedbackElement.style.color = "red";
+                }
+            }
+
+            loadQuestion();
+        </script>
+    </body>
+</html>

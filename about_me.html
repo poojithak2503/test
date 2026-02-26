@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Poojitha Kanuri</title>
+
+
+    <style>
+       
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+     
+        .profile-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .profile-img {
+            width: 180px;
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.1);
+            border-color: #2575fc;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+
+      
+        section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 5px solid #2575fc;
+            transition: 0.3s;
+        }
+
+        section:hover {
+            background-color: #f4f4f4;
+            transform: scale(1.02);
+            border-left: 5px solid #6a11cb;
+        }
+
+        h2, h3 {
+            text-align: center;
+            color: #444;
+        }
+
+        
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .skills-table th, .skills-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .skills-table th {
+            background-color: #2575fc;
+            color: white;
+            font-weight: bold;
+        }
+
+        .skills-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .skills-table tr:hover {
+            background-color: #dfe6e9;
+            transform: scale(1.01);
+            transition: 0.3s;
+        }
+
+        .contact {
+            text-align: center;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+      
+        .additional-img {
+            display: block;
+            margin: 20px auto;
+            width: 60%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        
+        .btn {
+            display: block;
+            width: 200px;
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 25px;
+            margin: 20px auto;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #2575fc, #6a11cb);
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+            .additional-img {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html"><button style="background-color: beige; border-radius:5px; margin:5px;">back home</button></a>
+   
+    </nav>
+    <header>
+        About Me - Poojitha Kanuri
+    </header>
+
+    <div class="profile-container">
+        <img src="images/photo.jpg" alt="Poojitha's Picture" class="profile-img">
+    </div>
+
+    <div class="container">
+        <section>
+            <h3>Career Objective</h3>
+            <p>Dedicated Computer Science student with a passion for technology, software development, and innovation. Seeking an opportunity to contribute my technical and problem-solving skills in a dynamic work environment.</p>
+        </section>
+
+        <section>
+            <h3>Education</h3>
+            <p>Bachelor's Degree in Electronics and Communication Engineering, Hyderabad.</p>
+            <p>Currently pursuing advanced studies in Computer Science.</p>
+        </section>
+
+        <section>
+            <h3>Experience</h3>
+            <p>Intern at Tech Solutions - Worked on Python-based automation and web development.</p>
+            <p>Collaborated on a team project to develop a task management application.</p>
+        </section>
+
+        <section>
+            <h3>Skills</h3>
+            <table class="skills-table">
+                <tr>
+                    <th>Skill</th>
+                    <th>Proficiency</th>
+                    <th>Experience</th>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>Advanced</td>
+                    <td>1 Years</td>
+                </tr>
+                <tr>
+                    <td>HTML & CSS</td>
+                    <td>Intermediate</td>
+                    <td>1.5 Years</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Intermediate</td>
+                    <td>1 Year</td>
+                </tr>
+                <tr>
+                    <td>Project Management</td>
+                    <td>Excellent</td>
+                    <td>3 Years</td>
+                </tr>
+                <tr>
+                    <td>Team Collaboration</td>
+                    <td>Strong</td>
+                    <td>4 Years</td>
+                </tr>
+            </table>
+        </section>
+
+        <img src="images/workspace2.jpg" alt="Workspace Setup" class="additional-img" height="200px" width="70px">
+
+        <section>
+            <h3>Contact Information</h3>
+            <p class="contact">
+                Email: poojithakanuri03@gmail.com <br>
+                Phone: +1 6034386680  <br>
+                LinkedIn: https://www.linkedin.com/in/poojitha-kanuri
+            </p>
+        </section>
+
+        <a href="resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+
+</body>
+</html>
